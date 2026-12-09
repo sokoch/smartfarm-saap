@@ -1,0 +1,10 @@
+{
+  "readings": [
+    {"timestamp": "2026-10-01T06:00:00", "metric": "temperature", "value": 24.5, "location": "Kampala"},
+    {"timestamp": "2026-10-01T06:00:00", "metric": "humidity", "value": 82.0, "location": "Kampala"},
+    {"timestamp": "2026-10-01T12:00:00", "metric": "temperature", "value": 29.0, "location": "Kampala"},
+    {"timestamp": "2026-10-01T12:00:00", "metric": "humidity", "value": 78.0, "location": "Kampala"},
+    {"timestamp": "2026-10-01T18:00:00", "metric": "temperature", "value": 26.5, "location": "Kampala"},
+    {"timestamp": "2026-10-01T18:00:00", "metric": "humidity", "value": 85.0, "location": "Kampala"}
+  ]
+}

@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime data
+alerts.log
+data/users.db
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/

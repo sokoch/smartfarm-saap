@@ -1,0 +1,16 @@
+{
+  "irrigation": {
+    "soil_moisture_critical": 20.0,
+    "soil_moisture_low": 30.0,
+    "irrigate_recommended_below": 30.0
+  },
+  "pest_risk": {
+    "humidity_high": 80.0,
+    "temp_min": 25.0,
+    "temp_max": 30.0
+  },
+  "drought_stress": {
+    "soil_moisture_threshold": 20.0,
+    "consecutive_readings": 3
+  }
+}
